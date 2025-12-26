@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Cloud | Register</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+<!-- Floating Emojis -->
+<div class="emoji e1">☁️</div>
+<div class="emoji e2">📁</div>
+<div class="emoji e3">🔐</div>
+<div class="emoji e4">🗄️</div>
+<div class="emoji e5">📄</div>
+
+<div class="auth-card">
+  <h2>Create Account</h2>
+  <p class="subtitle">Secure Cloud Platform</p>
+
+  <div class="input-group">
+    <input id="email" required>
+    <label>Email</label>
+  </div>
+
+  <div class="input-group">
+    <input id="password" type="password" required>
+    <label>Password</label>
+    <span class="toggle" onclick="togglePassword()">👁</span>
+  </div>
+
+  <button class="primary-btn" onclick="register()">Register</button>
+
+  <div class="divider">OR</div>
+
+  <div id="g_id_onload"
+       data-client_id="YOUR_GOOGLE_CLIENT_ID"
+       data-callback="googleLogin">
+  </div>
+  <div class="g_id_signin"></div>
+
+  <p id="msg" class="msg"></p>
+
+  <p class="switch">
+    Already have an account?
+    <a href="login.html">Login</a>
+  </p>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
